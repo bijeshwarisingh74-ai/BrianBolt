@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Clone | Native Edition</title>
+    <script type="importmap">
+    {
+      "imports": {
+        "marked": "https://cdn.jsdelivr.net/npm/marked/lib/marked.esm.js",
+        "lucide": "https://cdn.jsdelivr.net/npm/lucide@latest/dist/esm/lucide.js"
+      }
+    }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <aside class="sidebar">
+            <button class="new-chat-btn">+ New Chat</button>
+            <div class="history-list"></div>
+        </aside>
+        
+        <main class="chat-container">
+            <header class="chat-header">
+                <h1>Gemini <span>3.0</span></h1>
+            </header>
+
+            <section id="chat-window" class="chat-window">
+                <div class="welcome-screen">
+                    <h2>Hello, how can I help you today?</h2>
+                </div>
+            </section>
+
+            <footer class="input-area">
+                <div class="input-wrapper">
+                    <textarea id="user-input" placeholder="Enter a prompt here" rows="1"></textarea>
+                    <div class="input-actions">
+                        <button id="send-btn" disabled>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <p class="disclaimer">Gemini may display inaccurate info, including about people, so double-check its responses.</p>
+            </footer>
+        </main>
+    </div>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
